@@ -1,0 +1,6 @@
+Record ID, Age , Sex, Followup Days, Outcome
+001, 45 , F, 30, Recovered
+002, 62, M, , Pending
+001, 45 , F, 30, Recovered
+003, 29, F, 14, Recovered
+004, , M, 21, Follow-up
